@@ -22,6 +22,8 @@ Diagrama de la arquitectura que uso para mi canal: **dos agentes [Hermes Agent](
 | `agentes-hermes-arquitectura.drawio` | Fuente editable. Se abre y edita con [draw.io](https://app.diagrams.net/) (los iconos van embebidos, no requiere archivos externos). |
 | `tools/build_diagram.py` | Script en Python que genera el `.drawio` (layout, textos, colores e iconos). |
 | `tools/icons/` | Iconos SVG usados por el script (ver **Créditos**). |
+| `caratula-youtube.png` | Miniatura del video, 1280×720. |
+| `tools/caratula-youtube.html` | Fuente HTML de la miniatura (se renderiza a 1280×720 en el navegador). |
 
 ## Cómo editarlo
 
